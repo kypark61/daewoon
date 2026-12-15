@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>대운박사 · 2027 정미년 내 재물운 1분 무료 사주</title>
-<meta name="description" content="대운박사(운영: 대운컴퍼니)의 2027 정미년(丁未年) 재물운 사주. 생년월일시로 만세력 원국을 세우고 정미년의 재물 흐름을 읽어 드립니다. 무료 1분 사주, 24절기 정밀 계산.">
+<meta name="description" content="대운박사(운영: 대운컴퍼니)의 사주·운세 리포트. 생년월일시로 만세력 원국을 세우고 재물 흐름과 2027 정미년 운세를 읽어 드립니다. 무료 1분 사주, 24절기 정밀 계산. 분석서 3종 — 기본 15P 9,900원 · 프리미엄 100P 39,800원 · 2027 신년운세 포함 풀패키지 150P 59,800원.">
 <meta name="theme-color" content="#0E1013">
 <meta property="og:title" content="대운박사 · 2027 정미년 내 재물운 1분 무료 사주">
-<meta property="og:description" content="대운박사(대운컴퍼니)의 사주 여덟 자와 정미년의 기운으로 읽는 2027 재물운. 무료로 1분 만에.">
+<meta property="og:description" content="대운박사(대운컴퍼니)의 사주 여덟 자와 정미년의 기운으로 읽는 2027 재물운. 분석서는 기본 15P(9,900원)부터 150P 풀패키지(59,800원)까지 3종.">
 <meta property="og:type" content="website">
 <meta name="robots" content="index, follow">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230E1013'/%3E%3Ctext x='32' y='42' font-family='serif' font-size='26' fill='%23C8A96A' text-anchor='middle'%3E%E4%B8%81%E6%9C%AA%3C/text%3E%3C/svg%3E">
@@ -629,18 +629,170 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
 .lock-mini { font-size: 9px; opacity: 0.5; }
 
 .lock-cta { margin-top: 22px; text-align: center; }
-.lock-cta .btn { max-width: 360px; }
+.lock-cta .btn { max-width: 380px; margin-left: auto; margin-right: auto; }
+.lock-cta .btn + .btn { margin-top: 8px; }
+.lock-cta .btn--ghost { color: #EFEADF; background: rgba(255, 255, 255, 0.05); border-color: rgba(255, 255, 255, 0.16); }
+.lock-cta .btn--ghost:hover { background: rgba(255, 255, 255, 0.09); }
+.lock-loss {
+  margin: 0 0 14px; padding: 12px 14px; text-align: left;
+  font-size: 11.5px; line-height: 1.7; color: rgba(239, 234, 223, 0.66); word-break: keep-all;
+  background: rgba(200, 169, 106, 0.08); border-left: 2px solid rgba(200, 169, 106, 0.55);
+  border-radius: 0 8px 8px 0;
+}
+.lock-loss b { color: var(--gold-2); font-weight: 600; }
 .lock-cta p { margin-top: 10px; font-size: 10.5px; color: rgba(239, 234, 223, 0.35); }
+.lock-cta p b { color: var(--gold-2); font-weight: 600; }
 
 /* ---------------- 상품 / CTA ---------------- */
 .product { padding: 56px 0 20px; }
-.prod-card {
-  background: var(--paper-2); border: 1px solid var(--line); border-radius: 18px;
-  box-shadow: var(--sh-lift); overflow: hidden;
+.prod-head { margin-bottom: 22px; }
+.prod-headline {
+  font-family: var(--ff-serif); font-weight: 500;
+  font-size: clamp(21px, 5.4vw, 28px); line-height: 1.42; letter-spacing: -0.035em; margin-top: 9px;
+  word-break: keep-all;
 }
-.prod-body { padding: 24px 22px 26px; }
-.prod-top { display: flex; gap: 20px; align-items: center; }
-.book-wrap { flex: 0 0 108px; perspective: 700px; }
+.prod-em { color: var(--gold-3); }
+.prod-sub { margin-top: 10px; font-size: 12.5px; line-height: 1.8; color: var(--ink-3); max-width: 48ch; word-break: keep-all; }
+.prod-sub b { color: var(--ink); font-weight: 600; }
+
+/* 세로 스택 — 높은 가격이 위, 기본이 아래 */
+.prod-stack { display: grid; gap: 12px; }
+.prod-card {
+  position: relative; border-radius: 18px; border: 1px solid var(--line);
+  background: var(--paper-2); box-shadow: var(--sh-card); overflow: hidden;
+}
+.prod-card--bundle {
+  border-color: rgba(200, 169, 106, 0.45);
+  background: linear-gradient(180deg, #191D23 0%, #0E1013 78%);
+  box-shadow: 0 30px 64px -36px rgba(14, 16, 19, 0.9);
+}
+.prod-card--premium { border-color: rgba(200, 169, 106, 0.42); background: linear-gradient(180deg, #FFFDF8, #FBF6EA); }
+.prod-ribbon {
+  display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 14px;
+  text-align: center; word-break: keep-all;
+  background: linear-gradient(90deg, #BF9F5E, #E0C99B 46%, #C8A96A);
+  color: #1B1408; font-size: 11.5px; font-weight: 700; letter-spacing: -0.01em;
+}
+.prod-ribbon .r-dot { flex: 0 0 auto; width: 5px; height: 5px; border-radius: 50%; background: #1B1408; opacity: 0.5; }
+
+.prod-body { padding: 18px 18px 20px; display: grid; gap: 14px; }
+.prod-main { min-width: 0; }
+.prod-head-row { display: flex; align-items: center; gap: 8px; }
+.prod-badge {
+  font-size: 9.5px; font-weight: 700; letter-spacing: 0.14em; padding: 3px 9px;
+  border-radius: 100px; text-transform: uppercase; white-space: nowrap;
+}
+.prod-badge--event { color: #1B1408; background: linear-gradient(180deg, #E0C99B, #C8A96A); }
+.prod-badge--pick { color: var(--gold-3); background: rgba(200, 169, 106, 0.16); border: 1px solid rgba(200, 169, 106, 0.42); }
+.prod-badge--new { color: #141619; background: #EFEADF; }
+.prod-badge--base { color: var(--ink-4); border: 1px solid var(--line-2); }
+.prod-vol { margin-left: auto; font-size: 10.5px; color: var(--ink-4); letter-spacing: 0.06em; white-space: nowrap; }
+.prod-title {
+  font-family: var(--ff-serif); font-size: 19px; font-weight: 600;
+  letter-spacing: -0.035em; line-height: 1.4; margin: 9px 0 0; word-break: keep-all;
+}
+.prod-list { margin: 12px 0 0; display: grid; gap: 5px; }
+.prod-list li {
+  position: relative; padding-left: 14px; font-size: 12px; line-height: 1.6;
+  color: var(--ink-2); word-break: keep-all;
+}
+.prod-list li::before {
+  content: ""; position: absolute; left: 2px; top: 8px; width: 4px; height: 4px;
+  border-radius: 50%; background: var(--gold);
+}
+.prod-list li b { font-weight: 600; color: var(--ink); }
+.prod-aside { display: grid; gap: 8px; }
+.prod-price { display: grid; gap: 1px; }
+.prod-price strong { font-family: var(--ff-serif); font-size: 28px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+.prod-anchor { font-size: 11px; color: var(--ink-3); text-decoration: line-through; letter-spacing: 0.01em; }
+.prod-split { font-size: 10.5px; color: var(--ink-4); line-height: 1.5; }
+.prod-aside .btn { padding: 14px 18px; font-size: 14px; }
+.prod-guide {
+  justify-self: start; background: none; border: 0; padding: 0 0 1px;
+  border-bottom: 1px solid var(--line-2); font-size: 10.5px; color: var(--ink-4); cursor: pointer;
+}
+.prod-guide:hover { color: var(--ink-2); }
+
+/* 번들(다크) 카드 */
+.prod-card--bundle .prod-title { color: #F6F1E6; }
+.prod-card--bundle .prod-vol { color: rgba(239, 234, 223, 0.5); }
+.prod-card--bundle .prod-list li { color: rgba(239, 234, 223, 0.72); }
+.prod-card--bundle .prod-list li b { color: #F4EFE4; }
+.prod-card--bundle .prod-price strong { color: var(--gold-2); }
+.prod-card--bundle .prod-anchor { color: rgba(239, 234, 223, 0.46); }
+.prod-card--bundle .prod-split { color: rgba(239, 234, 223, 0.45); }
+.prod-card--bundle .prod-guide { color: rgba(239, 234, 223, 0.5); border-bottom-color: rgba(255, 255, 255, 0.18); }
+
+/* 4종 비교표 */
+.cmp-block { margin-top: 26px; }
+.cmp-title { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.cmp-title span { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-3); }
+.cmp-title em { font-style: normal; font-size: 9.5px; letter-spacing: 0.16em; color: var(--ink-4); }
+.cmp-wrap {
+  overflow-x: auto; -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--line); border-radius: 14px; background: var(--paper-2); box-shadow: var(--sh-card);
+}
+.cmp { min-width: 480px; }
+.cmp-head, .cmp-row { display: grid; grid-template-columns: 118px repeat(3, 1fr); gap: 8px; align-items: center; padding: 10px 12px; }
+.cmp-head { border-bottom: 1px solid var(--line); background: rgba(20, 22, 26, 0.035); }
+.cmp-head span { display: grid; gap: 1px; text-align: center; }
+.cmp-head b { font-family: var(--ff-serif); font-size: 11.5px; font-weight: 600; color: var(--ink); }
+.cmp-head em { font-style: normal; font-size: 9px; letter-spacing: 0.06em; color: var(--ink-4); }
+.cmp-row { border-bottom: 1px solid var(--line); }
+.cmp-row:last-child { border-bottom: 0; }
+.cmp-k { font-size: 10.5px; color: var(--ink-4); line-height: 1.45; word-break: keep-all; }
+.cmp-v { text-align: center; font-size: 11px; color: var(--ink-2); line-height: 1.4; }
+.cmp-v.is-yes { color: var(--gold-3); font-size: 13px; font-weight: 700; }
+.cmp-v.is-none { color: rgba(20, 22, 26, 0.18); }
+.cmp-anchor { color: var(--ink-4); font-size: 10px; font-weight: 400; }
+.cmp-row:last-child .cmp-v { font-family: var(--ff-serif); font-size: 11.5px; font-weight: 700; color: var(--ink); font-variant-numeric: tabular-nums; }
+
+/* 판매 조건 */
+.prod-spec { margin-top: 18px; border-top: 1px solid var(--line); }
+.prod-spec > div { display: grid; grid-template-columns: 62px 1fr; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.prod-spec dt { font-size: 10.5px; letter-spacing: 0.02em; color: var(--ink-4); padding-top: 1px; }
+.prod-spec dd { margin: 0; font-size: 12px; line-height: 1.65; color: var(--ink-3); word-break: keep-all; }
+.prod-spec dd b { color: var(--ink); font-weight: 600; }
+.prod-foot { margin-top: 14px; font-size: 11px; line-height: 1.75; color: var(--ink-4); text-align: center; word-break: keep-all; }
+.prod-foot b { color: var(--ink-2); font-weight: 600; }
+
+/* 랜딩 — 분석서 4종 라인업 */
+.lineup { margin-top: 26px; }
+.lineup-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+.lineup-kicker { font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-3); }
+.lineup-note { font-size: 10.5px; color: var(--ink-4); }
+.lineup-note b { color: var(--ink-2); font-weight: 600; }
+.lineup-list { display: grid; gap: 8px; }
+.lineup-item {
+  display: flex; align-items: center; gap: 12px; padding: 12px 14px;
+  border: 1px solid var(--line-2); border-radius: 12px; background: #FFFDF8; box-shadow: var(--sh-card);
+}
+.lineup-item--pick { border-color: rgba(200, 169, 106, 0.42); background: linear-gradient(180deg, #FFFDF7, #FAF4E8); }
+.lineup-item--event {
+  border-color: rgba(200, 169, 106, 0.55);
+  background: linear-gradient(180deg, #1A1E24, #11151A);
+  box-shadow: 0 20px 44px -28px rgba(14, 16, 19, 0.85);
+}
+.lineup-item--event .li-k { color: var(--gold-2); }
+.lineup-item--event .li-t { color: #F4EFE4; }
+.lineup-item--event .li-s { color: rgba(239, 234, 223, 0.5); }
+.lineup-item--event .li-side b { color: var(--gold-2); }
+.li-main { flex: 1; min-width: 0; display: grid; gap: 1px; }
+.li-k { font-size: 8.5px; letter-spacing: 0.16em; color: var(--gold-3); text-transform: uppercase; word-break: keep-all; }
+.li-t { font-family: var(--ff-serif); font-size: 12.5px; font-weight: 600; letter-spacing: -0.02em; color: var(--ink); line-height: 1.4; word-break: keep-all; }
+.li-s { font-size: 10px; color: var(--ink-4); line-height: 1.5; word-break: keep-all; }
+.li-side { flex: 0 0 auto; display: grid; gap: 6px; justify-items: end; }
+.li-side b { font-size: 14px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
+.li-anchor { font-size: 10px; color: var(--ink-3); text-decoration: line-through; text-align: right; }
+.lineup-item--event .li-anchor { color: rgba(239, 234, 223, 0.46); }
+.li-btn {
+  display: inline-flex; align-items: center; padding: 6px 11px; border-radius: 8px;
+  font-size: 11px; font-weight: 600; color: #14161A; white-space: nowrap;
+  background: linear-gradient(180deg, #D9BF88 0%, #C8A96A 60%, #BF9F5E 100%);
+  box-shadow: 0 6px 16px -10px rgba(200, 169, 106, 0.9);
+}
+.li-btn:active { transform: translateY(1px); }
+
 .book {
   width: 108px; height: 150px; border-radius: 3px 6px 6px 3px;
   background: linear-gradient(135deg, #1B1F24 0%, #111417 60%, #171B20 100%);
@@ -665,27 +817,6 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
 .book-mid .b-line { width: 18px; height: 1px; background: rgba(200, 169, 106, 0.6); margin: 7px auto; }
 .book-mid .b-sub { font-size: 5.5px; color: rgba(239, 234, 223, 0.45); letter-spacing: 0.1em; }
 .book-bot { font-size: 5px; letter-spacing: 0.12em; color: rgba(200, 169, 106, 0.6); text-align: center; position: relative; z-index: 1; }
-
-.prod-info { flex: 1; min-width: 0; }
-.prod-kicker { font-size: 10px; letter-spacing: 0.18em; color: var(--gold-3); text-transform: uppercase; }
-.prod-title { font-family: var(--ff-serif); font-size: 17.5px; font-weight: 500; line-height: 1.5; letter-spacing: -0.03em; margin: 5px 0 8px; word-break: keep-all; }
-.prod-price { display: flex; align-items: baseline; gap: 6px; }
-.prod-price strong { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }
-.prod-price span { font-size: 11px; color: var(--ink-4); }
-
-.prod-list { margin: 22px 0 20px; display: grid; gap: 0; border-top: 1px solid var(--line); }
-.prod-list li {
-  display: flex; align-items: center; gap: 12px;
-  padding: 12px 2px; border-bottom: 1px solid var(--line);
-  font-size: 12.5px; color: var(--ink-2);
-}
-.prod-list li .n {
-  font-family: var(--ff-serif); font-size: 10px; color: var(--gold-3);
-  width: 18px; flex: 0 0 18px;
-}
-.prod-list li b { font-weight: 600; color: var(--ink); }
-.prod-list li .pg { margin-left: auto; font-size: 10.5px; color: var(--ink-4); font-variant-numeric: tabular-nums; }
-.prod-note { margin-top: 12px; text-align: center; font-size: 11px; color: var(--ink-4); line-height: 1.6; }
 
 /* ---------------- 공유 ---------------- */
 .share-card {
@@ -732,6 +863,8 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
   padding-top: 1px;
 }
 .biz-line b { font-weight: 600; color: var(--ink); }
+.biz-line .bz { margin-left: 4px; font-weight: 600; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.biz-line .bz-anchor { margin-left: 3px; font-size: 10.5px; color: var(--ink-4); }
 .biz-info { margin-top: 12px; font-size: 11px; line-height: 1.75; color: var(--ink-3); word-break: keep-all; }
 .biz-facts { margin: 0 0 10px; padding: 10px 0 4px; border-top: 1px solid var(--line); }
 .biz-facts > div { display: flex; gap: 10px; align-items: baseline; padding: 3px 0; }
@@ -740,16 +873,6 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
 .biz-facts dd b { font-weight: 600; color: var(--ink); }
 .foot--landing { padding: 34px 0 96px; margin-top: 30px; }
 .foot--landing .disc { margin-top: 12px; padding-top: 12px; font-size: 11px; }
-
-/* 상품 스펙 (상품명·가격·판매자) */
-.prod-spec { margin-top: 14px; border-top: 1px solid var(--line); }
-.prod-spec > div {
-  display: flex; align-items: baseline; justify-content: space-between; gap: 14px;
-  padding: 8px 0; border-bottom: 1px solid var(--line);
-}
-.prod-spec dt { flex: 0 0 54px; font-size: 10.5px; letter-spacing: 0.04em; color: var(--ink-4); }
-.prod-spec dd { margin: 0; font-size: 12.5px; line-height: 1.55; color: var(--ink-3); text-align: right; word-break: keep-all; }
-.prod-spec dd b { color: var(--ink); font-weight: 600; }
 
 /* 리포트 표지 발행처 */
 .cover-brand {
@@ -800,7 +923,19 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
 }
 .modal-x:hover { background: rgba(20, 22, 26, 0.1); }
 .modal h3 { font-family: var(--ff-serif); font-size: 20px; font-weight: 600; letter-spacing: -0.02em; padding-right: 36px; }
-.modal .m-sub { font-size: 12px; color: var(--ink-3); margin: 6px 0 18px; line-height: 1.7; }
+.modal .m-kicker { font-size: 9.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold-3); margin-bottom: 6px; }
+.modal .m-sub { font-size: 12px; color: var(--ink-3); margin: 6px 0 16px; line-height: 1.7; }
+.modal .m-sub b { color: var(--ink); font-weight: 600; }
+.m-steps { display: grid; gap: 10px; margin: 0 0 16px; }
+.m-steps li { display: flex; gap: 10px; font-size: 11.5px; line-height: 1.65; color: var(--ink-3); }
+.m-steps li > div { min-width: 0; }
+.m-steps li > div > b:first-child { display: block; font-size: 12px; color: var(--ink); font-weight: 600; }
+.m-steps li > div > b { font-weight: 600; color: var(--ink-2); }
+.m-no {
+  flex: 0 0 18px; width: 18px; height: 18px; margin-top: 2px; border-radius: 50%;
+  display: grid; place-items: center; font-family: var(--ff-serif); font-size: 10px;
+  color: var(--gold-3); border: 1px solid rgba(200, 169, 106, 0.45);
+}
 .m-box { border: 1px solid var(--line); border-radius: 12px; padding: 14px 15px; background: #FFFDF8; }
 .m-row { display: flex; justify-content: space-between; gap: 12px; font-size: 12.5px; padding: 6px 0; }
 .m-row + .m-row { border-top: 1px solid var(--line); }
@@ -911,6 +1046,33 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
   .bullets li { font-size: 12.5px; line-height: 1.7; }
   .foot { padding-bottom: 80px; }
 }
+
+/* ---------------- 4종 스택 레이아웃 ---------------- */
+@media (min-width: 860px) {
+  #product .wrap { max-width: 860px; }
+  .prod-body { grid-template-columns: 1fr 236px; align-items: center; column-gap: 26px; padding: 20px 24px 22px; }
+  .prod-aside {
+    justify-items: end; text-align: right;
+    border-left: 1px solid var(--line); padding-left: 22px; align-self: stretch;
+    align-content: center;
+  }
+  .prod-guide { justify-self: end; }
+  .prod-title { font-size: 21px; }
+  .prod-list li { font-size: 12.5px; }
+  .prod-head-row { flex-wrap: wrap; }
+  .prod-card--bundle .prod-aside { border-left-color: rgba(255, 255, 255, 0.12); }
+  .cmp { min-width: 0; }
+  .cmp-title em { display: none; }
+  .cmp-head, .cmp-row { grid-template-columns: 190px repeat(3, 1fr); padding: 11px 18px; }
+  .cmp-head b { font-size: 12.5px; }
+  .cmp-head em { font-size: 9.5px; }
+  .cmp-k { font-size: 11px; }
+  .cmp-v { font-size: 12px; }
+}
+
+@media (min-width: 980px) {
+  #screen-input .lineup { max-width: 424px; width: 100%; margin: 28px auto 0; }
+}
 </style>
 </head>
 <body>
@@ -1001,9 +1163,55 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
         </li>
         <li>
           <span class="dot serif">三</span>
-          <div><b>결과는 무료, 심층 리포트는 선택</b>무료 결과지만 15P 리포트에서 월별 흐름까지 이어집니다.</div>
+          <div><b>결과는 무료, 분석서는 3종</b>이미 뽑아 드린 내 원국에 이어서, 15P 기본(9,900원)부터 150P 풀패키지(59,800원)까지.</div>
         </li>
       </ul>
+
+      <!-- ============ 분석서 4종 (랜딩) ============ -->
+      <section class="lineup" aria-labelledby="lineup-title">
+        <div class="lineup-head">
+          <span class="lineup-kicker" id="lineup-title">나에게 맞는 분석서</span>
+          <span class="lineup-note">카톡 채널 <b>대운박사</b>로 접수</span>
+        </div>
+        <ul class="lineup-list">
+          <li class="lineup-item lineup-item--event">
+            <div class="li-main">
+              <span class="li-k">연말 특별 · 가족 1명 무료</span>
+              <span class="li-t">프리미엄 + 2027 신년운세 풀패키지</span>
+              <span class="li-s">150P 이상 · 1장당 약 390원</span>
+            </div>
+            <div class="li-side">
+              <s class="li-anchor">89,000원</s>
+              <b>59,800원</b>
+              <a class="li-btn" href="https://pf.kakao.com/_FTqDX" target="_blank" rel="noopener" data-order="bundle">카톡 신청</a>
+            </div>
+          </li>
+          <li class="lineup-item lineup-item--pick">
+            <div class="li-main">
+              <span class="li-k">가장 인기 · 추천</span>
+              <span class="li-t">프리미엄 운명분석서</span>
+              <span class="li-s">100P 이상 · 월 330원 · 하루 11원</span>
+            </div>
+            <div class="li-side">
+              <s class="li-anchor">59,000원</s>
+              <b>39,800원</b>
+              <a class="li-btn" href="https://pf.kakao.com/_FTqDX" target="_blank" rel="noopener" data-order="premium">카톡 신청</a>
+            </div>
+          </li>
+          <li class="lineup-item">
+            <div class="li-main">
+              <span class="li-k">입문</span>
+              <span class="li-t">2027 신년 기본 분석</span>
+              <span class="li-s">15P · 성향 요약 + 정미년 재물 핵심</span>
+            </div>
+            <div class="li-side">
+              <s class="li-anchor">19,800원</s>
+              <b>9,900원</b>
+              <a class="li-btn" href="https://pf.kakao.com/_FTqDX" target="_blank" rel="noopener" data-order="basic">카톡 신청</a>
+            </div>
+          </li>
+        </ul>
+      </section>
     </div>
 
     <!-- ============ 브랜드 · 사업자 · 판매 상품 ============ -->
@@ -1023,8 +1231,9 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
             <div><dt>브랜드</dt><dd>대운박사 (카카오톡 채널명)</dd></div>
             <div><dt>문의</dt><dd>010-7107-2106</dd></div>
           </dl>
-          <p class="biz-line"><span class="k">판매 상품</span><b>대운박사 2027 정미년 재물운 15P 정밀 리포트 (PDF)</b></p>
-          <p class="biz-line"><span class="k">가격</span>9,900원 (부가세 포함) · 1회 결제 · 발송 24시간 이내</p>
+          <p class="biz-line"><span class="k">판매 상품</span><span><b>대운박사 2027 신년 기본 분석 (15P, PDF)</b><span class="bz">9,900원</span> <s class="bz-anchor">19,800원</s><br><b>대운박사 프리미엄 운명분석서 (100P 이상, PDF)</b><span class="bz">39,800원</span> <s class="bz-anchor">59,000원</s><br><b>대운박사 프리미엄 + 2027 신년운세 풀패키지 (150P 이상, PDF)</b><span class="bz">59,800원</span> <s class="bz-anchor">89,000원</s></span></p>
+          <p class="biz-line"><span class="k">가격</span><span>9,900원 ~ 59,800원 (부가세 포함) · 1회 결제 · 발송 24시간 이내</span></p>
+          <p class="biz-line"><span class="k">주문</span><span>카카오톡 채널 <b>대운박사</b> (pf.kakao.com/_FTqDX)</span></p>
         </div>
         <p class="disc">대운박사는 대운컴퍼니가 운영하는 사주·재물운 리포트 브랜드입니다. 이 페이지는 대운박사가 판매하는 2027 정미년 재물운 리포트의 안내 페이지이며, 무료 결과와 유료 리포트 모두 같은 만세력 엔진으로 계산합니다.</p>
       </div>
@@ -1058,30 +1267,28 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
   </div>
 </div>
 
-<!-- ============ 주문 모달 ============ -->
+<!-- ============ 주문 안내 (카톡 채널) ============ -->
 <div class="modal" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
   <div class="modal-bg" data-close></div>
   <div class="modal-panel">
     <button class="modal-x" aria-label="닫기" data-close>✕</button>
-    <h3 id="order-title">15P 심층 리포트 신청</h3>
-    <p class="m-sub">정미년 재물운을 15페이지로 정리해 PDF로 보내드립니다. 신청 후 24시간 안에 이메일로 도착합니다.</p>
+    <div class="m-kicker">ORDER · 카카오톡 채널</div>
+    <h3 id="order-title">기본 분석 신청</h3>
+    <p class="m-sub">카카오톡 채널 <b>대운박사</b>로 접수합니다. 생년월일시와 성함만 보내면 접수 완료, 입금 확인 후 24시간 안에 PDF로 보내드립니다.</p>
+    <ol class="m-steps">
+      <li><span class="m-no">1</span><div><b>카톡 채널 열기</b>아래 버튼을 누르면 카카오톡 채널 <b>대운박사</b>가 새 창으로 열립니다.</div></li>
+      <li><span class="m-no">2</span><div><b>생년월일시 · 성함 보내기</b>양력 생년월일과 태어난 시간(모르면 '모름'), 성함을 한 줄로 보내 주세요. 궁금한 질문 3개도 함께 적으면 따로 답변해 드립니다.</div></li>
+      <li><span class="m-no">3</span><div><b>입금 · 발송</b>금액과 계좌를 안내드리고, 확인 후 24시간 안에 PDF로 보내드립니다.</div></li>
+    </ol>
     <div class="m-box">
-      <div class="m-row"><span>상품명</span><b>대운박사 2027 정미년 재물운 15P 정밀 리포트 (PDF)</b></div>
-      <div class="m-row"><span>분량 · 형식</span><b>15페이지 · A4 PDF</b></div>
+      <div class="m-row"><span>상품명</span><b id="m-name">대운박사 기본 분석 (15장) PDF</b></div>
+      <div class="m-row"><span>분량 · 형식</span><b id="m-vol">15장 · A4 PDF</b></div>
       <div class="m-row"><span>판매자</span><b>대운컴퍼니 (대표 박경철 · 610-51-01171)</b></div>
-      <div class="m-row"><span>전달</span><b>신청 시 남긴 이메일</b></div>
-      <div class="m-row"><span>처리</span><b>24시간 이내</b></div>
+      <div class="m-row"><span>접수</span><b>카카오톡 채널 대운박사</b></div>
     </div>
-    <ul class="m-list" style="margin-top:16px">
-      <li>원국 정밀 해석 (십성·오행·용신) 3P</li>
-      <li>2027 월별 재물운 캘린더 4P</li>
-      <li>조심해야 할 3개월 · 기회의 달 3P</li>
-      <li>돈이 새는 습관과 막는 법 3P</li>
-      <li>행운 컬러·방향·숫자 처방 2P</li>
-    </ul>
-    <div class="m-total"><span>결제 금액 (부가세 포함)</span><strong>9,900원</strong></div>
-    <a class="btn btn--primary" id="order-cta" href="#">9,900원으로 신청하기</a>
-    <p class="m-fine" id="order-fine">신청·문의: 010-7107-2106 (문자 접수) · 신청 후 24시간 안에 이메일로 보내드립니다.</p>
+    <div class="m-total"><span>결제 금액 (부가세 포함)</span><strong id="m-price">9,900원</strong></div>
+    <a class="btn btn--primary" id="order-cta" href="https://pf.kakao.com/_FTqDX" target="_blank" rel="noopener">카카오톡 채널로 신청하기</a>
+    <p class="m-fine" id="order-fine">신청·문의: 010-7107-2106 (문자) · 카카오톡 채널 <b>대운박사</b></p>
     <div class="m-status" id="order-status" hidden></div>
   </div>
 </div>
@@ -1091,9 +1298,9 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: #B4574B;
 <div class="sticky-cta" id="sticky-cta">
   <div class="sc-info">
     <div class="sc-l">무료 결과는 여기까지</div>
-    <div class="sc-t">대운박사 15P 리포트 · 9,900원</div>
+    <div class="sc-t">분석서 3종 · 9,900원부터</div>
   </div>
-  <button class="btn btn--primary" data-order>리포트 보기</button>
+  <a class="btn btn--primary" href="#product">분석서 보기</a>
 </div>
 
 <script>
@@ -1720,9 +1927,35 @@ var SAJU = (function () {
 (function () {
   "use strict";
 
-  /* 결제 페이지 자리표시자 — 배포 시 실제 링크로 교체 */
-  var ORDER_LINK = "{{ORDER_LINK}}";
+  /* 주문 링크 — 카카오톡 채널 '대운박사' (tools/build.py CONFIG 에서 자동으로 채워짐) */
+  var ORDER_LINK = "https://pf.kakao.com/_FTqDX";
   var ORDER_LIVE = /^https?:\/\//i.test(ORDER_LINK);
+
+  /* 판매 상품 3종 */
+  var PRODUCTS = {
+    "bundle": {
+      short: "프리미엄 + 2027 신년운세 풀패키지",
+      spec: "대운박사 프리미엄 + 2027 신년운세 풀패키지 (150P 이상) PDF",
+      vol: "150P 이상 · A4 PDF",
+      price: "59,800원"
+    },
+    "premium": {
+      short: "프리미엄 운명분석서",
+      spec: "대운박사 프리미엄 운명분석서 (100P 이상) PDF",
+      vol: "100P 이상 · A4 PDF",
+      price: "39,800원"
+    },
+    "basic": {
+      short: "2027 신년 기본 분석",
+      spec: "대운박사 2027 신년 기본 분석 (15P) PDF",
+      vol: "15P · A4 PDF",
+      price: "9,900원"
+    }
+  };
+
+  var KAKAO_ICON =
+    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">' +
+    '<path d="M12 3.6C6.6 3.6 2.2 7 2.2 11.2c0 2.6 1.6 4.9 4.1 6.4-.2.8-.8 2.6-.9 3 0 .1 0 .2.2.3.1.1.3.1.4 0 .5-.3 3-1.9 3.6-2.3.7.1 1.5.2 2.4.2 5.4 0 9.8-3.4 9.8-7.6S17.4 3.6 12 3.6z" fill="currentColor"/></svg>';
 
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
@@ -1904,6 +2137,141 @@ var SAJU = (function () {
     sticky.classList.remove("is-on");
     $("#tb-note").textContent = "무료 · 약 1분";
     window.scrollTo({ top: 0, behavior: "auto" });
+  }
+
+  /* ---------------- 상품 3종 (세로 스택 · 3의 법칙/앵커링) ---------------- */
+  function productCard(o) {
+    var items = o.items.map(function (t) { return "<li>" + t + "</li>"; }).join("");
+    return '<article class="prod-card prod-card--' + o.key + '">' +
+      (o.ribbon ? '<div class="prod-ribbon"><span class="r-dot" aria-hidden="true"></span>' + o.ribbon + "</div>" : "") +
+      '<div class="prod-body">' +
+        '<div class="prod-main">' +
+          '<div class="prod-head-row">' +
+            '<span class="prod-badge prod-badge--' + o.badgeKind + '">' + o.badge + "</span>" +
+            '<span class="prod-vol">' + o.vol + "</span>" +
+          "</div>" +
+          '<h4 class="prod-title">' + o.name + "</h4>" +
+          '<ul class="prod-list">' + items + "</ul>" +
+        "</div>" +
+        '<div class="prod-aside">' +
+          '<div class="prod-price">' +
+            '<span class="prod-anchor">정가 ' + o.anchor + "원</span>" +
+            "<strong>" + o.price + "원</strong>" +
+            '<span class="prod-split">' + o.split + " · 부가세 포함</span>" +
+          "</div>" +
+          '<a class="btn ' + o.btn + '" data-order="' + o.key + '" href="' + ORDER_LINK +
+            '" target="_blank" rel="noopener">' + KAKAO_ICON + "<span>" + o.cta + "</span></a>" +
+          '<button class="prod-guide" type="button" data-guide="' + o.key + '">주문 방법 보기</button>' +
+        "</div>" +
+      "</div>" +
+    "</article>";
+  }
+
+  function productSection() {
+    var cards = [
+      productCard({
+        key: "bundle",
+        badge: "연말 특별",
+        badgeKind: "event",
+        vol: "150P 이상",
+        name: "프리미엄 + 2027 신년운세 풀패키지",
+        items: [
+          "프리미엄 운명분석서 <b>100P+</b> + 2027 신년운세 <b>50P</b> 통합본",
+          "<b>가족 1명 기본 분석(9,900원 상당) 무료</b> 추가 증정",
+          "신청할 때 가족 성함·생년월일시만 함께 적어 주세요",
+          "재물·직업·배우자·건강·귀인 · 월별 운세 & 10년 대운",
+          "<b>궁금한 질문 3개 개인 답변 무료 포함</b>"
+        ],
+        anchor: "89,000",
+        price: "59,800",
+        split: "1장당 약 390원",
+        cta: "풀패키지 신청 · 59,800원",
+        ribbon: "연말 특별 행사 · 가족 1명 기본 분석(9,900원 상당) 무료 증정",
+        btn: "btn--primary"
+      }),
+      productCard({
+        key: "premium",
+        badge: "가장 인기 · 추천",
+        badgeKind: "pick",
+        vol: "100P 이상",
+        name: "프리미엄 운명분석서",
+        items: [
+          "재물 · 직업 · 배우자 · 건강 · 귀인",
+          "월별 운세 & 앞으로의 <b>10년 대운</b>",
+          "원국·십성·용신 정밀 해석",
+          "<b>궁금한 질문 3개 개인 답변 무료 포함</b>"
+        ],
+        anchor: "59,000",
+        price: "39,800",
+        split: "10년 대운 기준 월 330원 · 하루 11원",
+        cta: "내 100장 운명서 이어 받기",
+        btn: "btn--dark"
+      }),
+      productCard({
+        key: "basic",
+        badge: "입문",
+        badgeKind: "base",
+        vol: "15P",
+        name: "2027 신년 기본 분석",
+        items: [
+          "타고난 성향 요약",
+          "2027 정미년 재물 흐름 핵심"
+        ],
+        anchor: "19,800",
+        price: "9,900",
+        split: "2027 한 해 기준 하루 27원",
+        cta: "기본 분석 신청 · 9,900원",
+        btn: "btn--dark"
+      })
+    ].join("");
+
+    var cmpHead = ["", "기본 15P", "프리미엄 100P+", "풀패키지 150P+"];
+    var cmpRows = [
+      ["타고난 성향·재물 흐름", "✓", "✓", "✓"],
+      ["2027 정미년 재물운", "핵심 요약", "월별", "월별 + 열두 달"],
+      ["재물·직업·배우자·건강·귀인", "—", "✓", "✓"],
+      ["앞으로의 10년 대운", "—", "✓", "✓"],
+      ["궁금한 질문 3개 답변", "—", "무료 포함", "무료 포함"],
+      ["가족 1명 기본 분석", "—", "—", "무료 증정"],
+      ["가격", "~~19,800~~ 9,900원", "~~59,000~~ 39,800원", "~~89,000~~ 59,800원"]
+    ];
+    function cell(v) {
+      if (v === "—") return '<span class="cmp-v is-none">—</span>';
+      if (v === "✓") return '<span class="cmp-v is-yes">✓</span>';
+      var strike = v.match(/^~~([\d,]+)~~ (.+)$/);
+      if (strike) {
+        return '<span class="cmp-v"><s class="cmp-anchor">' + strike[1] + "</s> " + strike[2] + "</span>";
+      }
+      return '<span class="cmp-v">' + v + "</span>";
+    }
+    var cmpHTML =
+      '<div class="cmp-head"><span class="cmp-k"></span>' +
+        cmpHead.slice(1).map(function (h) { return "<span><b>" + h + "</b></span>"; }).join("") +
+      "</div>" +
+      cmpRows.map(function (row) {
+        return '<div class="cmp-row"><span class="cmp-k">' + row[0] + "</span>" +
+          row.slice(1).map(cell).join("") + "</div>";
+      }).join("");
+
+    return '<section class="sec product reveal" id="product"><div class="wrap">' +
+      '<div class="prod-head">' +
+        '<span class="kicker"><span class="k-line"></span>REPORTS · 3</span>' +
+        '<h3 class="prod-headline">무료로 뽑아 드린 내 원국,<br><span class="prod-em">어디까지 이어 갈까요</span></h3>' +
+        '<p class="prod-sub">24절기 천문 절입 시각까지 반영한 정밀 만세력으로 계산한 <b>내 사주 8자</b>는 이미 나와 있습니다. 같은 원국에서 출발한 세 가지 깊이 중에서 고르세요. 모든 상품은 카카오톡 채널 <b>대운박사</b>로 접수합니다.</p>' +
+      "</div>" +
+      '<div class="prod-stack">' + cards + "</div>" +
+      '<div class="cmp-block">' +
+        '<div class="cmp-title"><span>3종 한눈에 비교</span><em>SWIPE</em></div>' +
+        '<div class="cmp-wrap"><div class="cmp">' + cmpHTML + "</div></div>" +
+      "</div>" +
+      '<dl class="prod-spec">' +
+        "<div><dt>판매자</dt><dd>대운컴퍼니 (대표 박경철 · 610-51-01171)</dd></div>" +
+        "<div><dt>상품명</dt><dd><b>대운박사 2027 신년 기본 분석(15P) · 프리미엄 운명분석서(100P 이상) · 프리미엄+2027 신년운세 풀패키지(150P 이상)</b> — 모두 PDF 리포트</dd></div>" +
+        "<div><dt>결제</dt><dd>표시 가격 모두 부가세 포함 · 카카오톡 채널 <b>대운박사</b> 접수 후 입금 안내</dd></div>" +
+        "<div><dt>발송</dt><dd>입금 확인 후 24시간 안에 이메일로 PDF 발송</dd></div>" +
+      "</dl>" +
+      '<p class="prod-foot">카톡 채널 <b>대운박사</b>에서 <b>생년월일시·성함</b>만 보내면 접수 완료 · 궁금한 질문 3개도 함께 적어 주세요</p>' +
+      "</div></section>";
   }
 
   /* ---------------- 리포트 렌더 ---------------- */
@@ -2094,8 +2462,8 @@ var SAJU = (function () {
           '<div class="lock-head"><span class="lock-icon">' +
             '<svg width="11" height="13" viewBox="0 0 12 14" fill="none"><path d="M3 6V4.2a3 3 0 1 1 6 0V6M2 6h8v6.5H2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>' +
           '</span><span class="lock-eyebrow">Locked · 유료 리포트</span></div>' +
-          '<h3 class="lock-title">월별 타이밍과 처방은<br>15P 리포트에 담았습니다</h3>' +
-          '<p class="lock-sub">무료 결과는 원국과 3줄 요약까지. 아래는 리포트에 들어가는 항목을 그대로 옮긴 미리보기입니다.</p>' +
+          '<h3 class="lock-title">월별 타이밍과 처방은<br>리포트에 담았습니다</h3>' +
+          '<p class="lock-sub">무료 결과는 원국과 3줄 요약까지. 아래는 15P 기본 분석에 들어가는 항목을 그대로 옮긴 미리보기이고, 프리미엄(100P+)에서는 여기에 12개월 운세·10년 대운·질문 3개 답변이 이어집니다.</p>' +
           '<div class="lock-chips"><span><b>12</b>개월 흐름</span><span><b>3</b>개 기회의 달</span><span><b>3</b>개 조정의 달</span><span><b>1</b>개 행운 처방</span></div>' +
           '<div class="lock-cards">' +
             '<div class="lock-card lock-card--wide">' +
@@ -2118,46 +2486,17 @@ var SAJU = (function () {
             "</div>" +
           "</div>" +
           '<div class="lock-cta">' +
-            '<button class="btn btn--primary" data-order>잠금 해제 · 대운박사 15P 리포트 9,900원</button>' +
-            '<p>신청 후 24시간 안에 이메일로 보내드립니다.</p>' +
+            '<p class="lock-loss">돈 새는 달과 피해야 할 타이밍을 모르고 지나치면, 그 한 해는 그대로 갑니다. 이미 뽑아 둔 내 원국·2027 재물지수에 이어서 <b>내 사주의 12개월 흐름</b>을 지금 확인하세요.</p>' +
+            '<a class="btn btn--primary" data-order="premium" href="' + ORDER_LINK + '" target="_blank" rel="noopener">' + KAKAO_ICON +
+              '<span>내 100장 운명서 이어 받기 · 39,800원</span></a>' +
+            '<a class="btn btn--ghost" href="#product">3종 비교 보기 · 입문판 9,900원부터</a>' +
+            '<p>카톡 채널 <b>대운박사</b>로 접수 · 생년월일시·성함만 보내면 완료 · 24시간 안에 이메일 발송</p>' +
           "</div>" +
         "</div>" +
       "</section>" +
 
-      /* ---------- 상품 ---------- */
-      '<section class="sec product reveal"><div class="wrap">' +
-        '<div class="prod-card">' +
-          '<div class="prod-body">' +
-            '<div class="prod-top">' +
-              '<div class="book-wrap"><div class="book">' +
-                '<div class="book-top">Personal Report</div>' +
-                '<div class="book-mid"><div class="b-year">2027</div><div class="b-title">財物運</div><div class="b-line"></div>' +
-                '<div class="b-sub">' + esc(r.input.name || "MY") + " · 丁未年 15P</div></div>" +
-                '<div class="book-bot">MANSEIRYEOK EDITION</div>' +
-              "</div></div>" +
-              '<div class="prod-info">' +
-                '<div class="prod-kicker">Premium PDF · 대운박사</div>' +
-                '<div class="prod-title">대운박사 2027 정미년<br>재물운 15P 정밀 리포트</div>' +
-                '<div class="prod-price"><strong>9,900원</strong><span>부가세 포함 · PDF 15P</span></div>' +
-              "</div>" +
-            "</div>" +
-            '<ul class="prod-list">' +
-              '<li><span class="n">01</span><span><b>원국 정밀 해석</b> — 십성·오행·용신</span><span class="pg">3P</span></li>' +
-              '<li><span class="n">02</span><span><b>2027 월별 재물운 캘린더</b></span><span class="pg">4P</span></li>' +
-              '<li><span class="n">03</span><span><b>조심할 3개월 · 기회의 달</b></span><span class="pg">3P</span></li>' +
-              '<li><span class="n">04</span><span><b>돈이 새는 습관과 막는 법</b></span><span class="pg">3P</span></li>' +
-              '<li><span class="n">05</span><span><b>행운 컬러·방향·숫자 처방</b></span><span class="pg">2P</span></li>' +
-            "</ul>" +
-            '<dl class="prod-spec">' +
-              '<div><dt>상품명</dt><dd><b>대운박사 2027 정미년 재물운 15P 정밀 리포트 (PDF)</b></dd></div>' +
-              '<div><dt>가격</dt><dd><b>9,900원</b> (부가세 포함)</dd></div>' +
-              '<div><dt>판매자</dt><dd>대운컴퍼니 (대표 박경철 · 610-51-01171)</dd></div>' +
-            "</dl>" +
-            '<button class="btn btn--dark" data-order>15P 맞춤 심층 PDF 리포트 받기 · 9,900원</button>' +
-            '<p class="prod-note">신청 후 24시간 안에 이메일로 발송 · 결제 전 내용 확인 가능</p>' +
-          "</div>" +
-        "</div>" +
-      "</div></section>" +
+      /* ---------- 상품 2종 ---------- */
+      productSection() +
 
       /* ---------- 공유 ---------- */
       '<section class="sec reveal"><div class="wrap">' +
@@ -2186,8 +2525,13 @@ var SAJU = (function () {
             '<div><dt>브랜드</dt><dd>대운박사 (카카오톡 채널명)</dd></div>' +
             '<div><dt>문의</dt><dd>010-7107-2106</dd></div>' +
           "</dl>" +
-          '<p class="biz-line"><span class="k">판매 상품</span><b>대운박사 2027 정미년 재물운 15P 정밀 리포트 (PDF)</b></p>' +
-          '<p class="biz-line"><span class="k">가격</span>9,900원 (부가세 포함)</p>' +
+          '<p class="biz-line"><span class="k">판매 상품</span><span>' +
+            '<b>대운박사 2027 신년 기본 분석 (15P, PDF)</b><span class="bz">9,900원</span> <s class="bz-anchor">19,800원</s><br>' +
+            '<b>대운박사 프리미엄 운명분석서 (100P 이상, PDF)</b><span class="bz">39,800원</span> <s class="bz-anchor">59,000원</s><br>' +
+            '<b>대운박사 프리미엄 + 2027 신년운세 풀패키지 (150P 이상, PDF)</b><span class="bz">59,800원</span> <s class="bz-anchor">89,000원</s>' +
+          "</span></p>" +
+          '<p class="biz-line"><span class="k">가격</span><span>9,900원 ~ 59,800원 (부가세 포함) · 1회 결제 · 발송 24시간 이내</span></p>' +
+          '<p class="biz-line"><span class="k">주문</span><span>카카오톡 채널 <b>대운박사</b> (pf.kakao.com/_FTqDX)</span></p>' +
         "</div>" +
         '<p class="publisher">이 리포트는 대운박사(운영: 대운컴퍼니)가 발행합니다.</p>' +
         "<h4>계산 기준</h4>" +
@@ -2315,26 +2659,74 @@ var SAJU = (function () {
     }
   });
 
-  $("#order-cta").addEventListener("click", function (e) {
+  /* ---------------- 주문 (카톡 채널) ---------------- */
+  var guideKey = "15p";
+
+  function openGuide(key) {
+    var p = PRODUCTS[key] || PRODUCTS["15p"];
+    guideKey = key;
+    $("#order-title").textContent = p.short + " 신청";
+    $("#m-name").textContent = p.spec;
+    $("#m-vol").textContent = p.vol;
+    $("#m-price").textContent = p.price;
+    var cta = $("#order-cta");
+    var st = $("#order-status");
+    if (st) st.hidden = true;
+    if (ORDER_LIVE) {
+      cta.setAttribute("href", ORDER_LINK);
+      cta.hidden = false;
+    } else {
+      cta.hidden = true;
+      if (st) {
+        st.hidden = false;
+        st.textContent = "주문 링크가 아직 연결되지 않았습니다. 010-7107-2106으로 문자 주시면 안내드립니다.";
+      }
+    }
+    openModal();
+  }
+
+  /* 카톡 버튼은 <a target="_blank"> 라서 새 창이 그대로 열린다.
+     링크가 없거나 팝업이 막히면 안내 시트로 대신한다. */
+  function bindOrderLinks() {
+    $$("[data-order]").forEach(function (a) {
+      if (a.__bound) return;
+      a.__bound = true;
+      a.addEventListener("click", function (e) {
+        if (!ORDER_LIVE) {
+          e.preventDefault();
+          openGuide(a.getAttribute("data-order"));
+          return;
+        }
+        toast("카톡 채널 '대운박사'가 새 창으로 열립니다 · 생년월일시·성함만 보내면 접수 완료");
+      });
+    });
+    $$("[data-guide]").forEach(function (b) {
+      if (b.__bound) return;
+      b.__bound = true;
+      b.addEventListener("click", function () { openGuide(b.getAttribute("data-guide")); });
+    });
+  }
+
+  var orderCta = $("#order-cta");
+  if (orderCta) orderCta.addEventListener("click", function (e) {
     if (!ORDER_LIVE) {
       e.preventDefault();
       var st = $("#order-status");
       st.hidden = false;
-      st.textContent = "아직 온라인 결제 전 단계입니다. 010-7107-2106으로 문자 주시면 결제 방법과 받으실 이메일을 확인해 24시간 안에 PDF로 보내드립니다.";
+      st.textContent = "주문 링크가 아직 연결되지 않았습니다. 010-7107-2106으로 문자 주시면 결제 방법과 받으실 이메일을 확인해 보내드립니다.";
       toast("신청·문의 010-7107-2106");
       return;
     }
-    e.preventDefault();
-    window.open(ORDER_LINK, "_blank", "noopener");
+    toast(PRODUCTS[guideKey].short + " · 카톡 채널로 이동합니다");
   });
+
+  bindOrderLinks();
 
   var scrollBound = false;
 
   /* ---------------- 리포트 이벤트 ---------------- */
   function bindReport() {
-    $$("[data-order]").forEach(function (b) {
-      b.addEventListener("click", openModal);
-    });
+    bindOrderLinks();
     var copyBtn = $("#copy-btn");
     if (copyBtn) copyBtn.addEventListener("click", function () {
       var t = shareText();
