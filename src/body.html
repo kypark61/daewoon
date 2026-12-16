@@ -1,0 +1,240 @@
+<header class="topbar">
+  <div class="tb-inner">
+    <div class="brand">
+      <span class="seal" aria-hidden="true">大運</span>
+      <span class="brand-txt">대운박사 <em id="brand-mode">財物運 2027</em></span>
+    </div>
+    <span class="tb-note" id="tb-note">무료 · 약 1분</span>
+  </div>
+</header>
+
+<main>
+  <!-- ============ 01. 입력 ============ -->
+  <section class="screen is-active" id="screen-input">
+    <div class="hero">
+      <div class="hero-inner">
+        <p class="kicker kicker--light"><span class="k-line"></span><span id="hero-kicker">대운박사 · 2027 丁未年 · 財物運 報告</span></p>
+        <h1 class="hero-title"><span id="hero-t1">올해, 돈이</span><br><span class="gold" id="hero-t2">어디로 흐르는지</span></h1>
+        <p class="lede" id="hero-lede">생년월일시로 만세력 원국을 세우고, 정미년의 재물 흐름을 읽어 드립니다. 가입도 결제도 없이 1분.</p>
+        <div class="hero-meta">
+          <span>24절기 정밀 계산</span><span>·</span>
+          <span>사주 8자 원국</span><span>·</span>
+          <span>무료</span>
+        </div>
+      </div>
+      <div class="hero-mark" aria-hidden="true">丁未</div>
+    </div>
+
+    <div class="form-wrap">
+      <form class="card form" id="saju-form" novalidate>
+        <div class="form-head">
+          <h2>생년월일시 입력</h2>
+          <span>양력 기준</span>
+        </div>
+
+        <div class="field field--cat">
+          <label>지금 궁금한 분야 <span class="tag tag--ghost">1개 선택</span></label>
+          <div class="cat-grid" role="radiogroup" aria-label="관심 분야 선택">
+            <label class="cat-chip"><input type="radio" name="category" value="wealth" checked><span><em class="serif">財</em>재물 · 사업운</span></label>
+            <label class="cat-chip"><input type="radio" name="category" value="career"><span><em class="serif">官</em>직장 · 이직운</span></label>
+            <label class="cat-chip"><input type="radio" name="category" value="love"><span><em class="serif">緣</em>연애 · 궁합운</span></label>
+            <label class="cat-chip"><input type="radio" name="category" value="health"><span><em class="serif">健</em>건강 · 2027 총운</span></label>
+          </div>
+          <p class="hint">고른 분야에 맞춰 결과의 핵심 해석과 2027 포인트가 달라집니다.</p>
+        </div>
+
+        <div class="field">
+          <label>생년월일 <span class="tag">양력</span></label>
+          <div class="date-row">
+            <select id="f-year" aria-label="출생 연도"><option value="">연도</option></select>
+            <select id="f-month" aria-label="출생 월"><option value="">월</option></select>
+            <select id="f-day" aria-label="출생 일"><option value="">일</option></select>
+          </div>
+          <p class="hint">음력 생일이라면 양력으로 바꿔서 넣어 주세요.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-time">출생 시간</label>
+          <select id="f-time" name="time">
+            <option value="unknown" selected>시간 모름 (시주 제외)</option>
+          </select>
+          <p class="hint">모르면 그대로 두세요. 6자로 계산하고, 결과지에 표시해 둡니다.</p>
+        </div>
+
+        <div class="field">
+          <label>성별</label>
+          <div class="seg" role="radiogroup" aria-label="성별">
+            <label><input type="radio" name="gender" value="m" checked><span>남성</span></label>
+            <label><input type="radio" name="gender" value="f"><span>여성</span></label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-name">이름 <span class="tag tag--ghost">선택</span></label>
+          <input id="f-name" name="name" type="text" maxlength="12" placeholder="결과지에 표시됩니다" autocomplete="nickname">
+        </div>
+
+        <button class="btn btn--primary" type="submit" id="submit-btn">
+          <span id="submit-label">내 재물·사업운 확인하기</span>
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <p class="fineprint">
+          <svg width="11" height="13" viewBox="0 0 12 14" fill="none" aria-hidden="true"><path d="M3 6V4.2a3 3 0 1 1 6 0V6M2 6h8v6.5H2z" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/></svg>
+          입력값은 서버로 전송되지 않고 이 브라우저에서만 계산됩니다.
+        </p>
+        <p class="fineprint" id="form-error" role="alert" style="color:#A8544A;display:none"></p>
+      </form>
+
+      <ul class="trust">
+        <li>
+          <span class="dot serif">一</span>
+          <div><b>24절기 절입 시각까지 반영</b>천문 계산으로 뽑은 절입 시각으로 년주·월주를 나눕니다.</div>
+        </li>
+        <li>
+          <span class="dot serif">二</span>
+          <div><b>일간·십성으로 읽는 재물 구조</b>2027 정미년의 천간·지지가 내 일간과 어떻게 맞물리는지 계산합니다.</div>
+        </li>
+        <li>
+          <span class="dot serif">三</span>
+          <div><b>결과는 무료, 분석서는 3종</b>이미 뽑아 드린 내 원국에 이어서, 15P 정밀 리포트({{PRICE_BASIC}}원)·프리미엄 운세 분석(100P+)·2인 정밀 궁합(120P+)으로.</div>
+        </li>
+      </ul>
+
+      <!-- ============ 분석서 3종 (랜딩) ============ -->
+      <section class="lineup" aria-labelledby="lineup-title">
+        <div class="lineup-head">
+          <span class="lineup-kicker" id="lineup-title">나에게 맞는 분석서 3종</span>
+          <span class="lineup-note">카톡 채널 <b>대운박사</b>로 접수</span>
+        </div>
+        <ul class="lineup-list">
+          <li class="lineup-item lineup-item--pick">
+            <div class="li-main">
+              <span class="li-k">입문 · 유입</span>
+              <span class="li-t">2027 정미년 재물운 15P 정밀 리포트</span>
+              <span class="li-s">15P PDF · 정미년 재물 흐름 정밀 분석</span>
+            </div>
+            <div class="li-side">
+              <b>{{PRICE_BASIC}}원</b>
+              <a class="li-btn" href="{{KAKAO_URL}}" target="_blank" rel="noopener" data-order="basic">15P 신청</a>
+            </div>
+          </li>
+          <li class="lineup-item lineup-item--event">
+            <div class="li-main">
+              <span class="li-k">심층 · 한 사람</span>
+              <span class="li-t">프리미엄 운세 분석 (100P+)</span>
+              <span class="li-s">한 사람 사주를 100P 이상 정밀 해석</span>
+            </div>
+            <div class="li-side">
+              <b>{{CONSULT_LABEL}}</b>
+              <a class="li-btn" href="{{KAKAO_URL}}" target="_blank" rel="noopener" data-order="premium">프리미엄 상담</a>
+            </div>
+          </li>
+          <li class="lineup-item lineup-item--event">
+            <div class="li-main">
+              <span class="li-k">심층 · 두 사람</span>
+              <span class="li-t">2인 정밀 궁합 (120P+)</span>
+              <span class="li-s">두 사람 사주만 보는 궁합 · 합충·대운 비교</span>
+            </div>
+            <div class="li-side">
+              <b>{{CONSULT_LABEL}}</b>
+              <a class="li-btn" href="{{KAKAO_URL}}" target="_blank" rel="noopener" data-order="gunghap">궁합 상담</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- ============ 브랜드 · 사업자 · 판매 상품 ============ -->
+    <footer class="foot foot--landing" id="biz-footer">
+      <div class="wrap">
+        <div class="biz">
+          <div class="biz-head">
+            <span class="biz-seal" aria-hidden="true">大運</span>
+            <div class="biz-name">대운박사<small>사주 · 재물운 리포트 브랜드</small></div>
+          </div>
+          <dl class="biz-facts">
+            <div><dt>상호</dt><dd><b>대운컴퍼니</b></dd></div>
+            <div><dt>대표</dt><dd>박경철</dd></div>
+            <div><dt>사업자등록번호</dt><dd>610-51-01171</dd></div>
+            <div><dt>소재지</dt><dd>인천광역시 서구 청라한내로72번길 13, 413-비23호(청라동, 청라 큐브시그니처 2차 오피스텔)</dd></div>
+            <div><dt>업태 · 종목</dt><dd>정보통신업 / 포털 및 기타 인터넷 정보 매매 서비스업</dd></div>
+            <div><dt>브랜드</dt><dd>대운박사 (카카오톡 채널명)</dd></div>
+            <div><dt>문의</dt><dd>010-7107-2106</dd></div>
+          </dl>
+          <p class="biz-line"><span class="k">판매 상품</span><span><b>대운박사 2027 정미년 재물운 15P 정밀 리포트 (PDF)</b><span class="bz">{{PRICE_BASIC}}원</span><br><b>대운박사 프리미엄 운세 분석 (100P+, 1인 심층 분석서, PDF)</b><span class="bz">{{CONSULT_LABEL}}</span><br><b>대운박사 2인 정밀 궁합 (120P+, 두 사람 궁합 리포트, PDF)</b><span class="bz">{{CONSULT_LABEL}}</span></span></p>
+          <p class="biz-line"><span class="k">가격</span><span>{{PRICE_BASIC}}원 · 프리미엄 운세 분석·2인 정밀 궁합은 맞춤 구성 후 상담 시 안내 (모두 부가세 포함) · 1회 결제 · 발송 24시간 이내</span></p>
+          <p class="biz-line"><span class="k">주문</span><span>카카오톡 채널 <b>대운박사</b> (pf.kakao.com/_FTqDX)</span></p>
+        </div>
+        <p class="disc">대운박사는 대운컴퍼니가 운영하는 사주·재물운 리포트 브랜드입니다. 이 페이지는 대운박사가 판매하는 2027 정미년 재물운 리포트의 안내 페이지이며, 무료 결과와 유료 리포트 모두 같은 만세력 엔진으로 계산합니다.</p>
+      </div>
+    </footer>
+  </section>
+
+  <!-- ============ 02. 리포트 ============ -->
+  <section class="screen" id="screen-report">
+    <div id="report-root"></div>
+  </section>
+</main>
+
+<!-- ============ 로딩 ============ -->
+<div class="loading" id="loading" aria-live="polite" aria-hidden="true">
+  <div class="loading-inner">
+    <div class="load-wheel">
+      <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" stroke="rgba(255,255,255,.08)" stroke-width="1"/>
+        <circle cx="32" cy="32" r="30" stroke="#C8A96A" stroke-width="1" stroke-dasharray="26 163" stroke-linecap="round"/>
+      </svg>
+      <span class="load-glyph">丁未</span>
+    </div>
+    <p class="load-title">만세력 원국을 세우고 있습니다</p>
+    <ul class="load-steps" id="load-steps">
+      <li>생년월일시 → 사주 여덟 자</li>
+      <li>24절기 절입 시각 대조</li>
+      <li>2027 정미년 세운·월운 산출</li>
+      <li id="load-step-last">재물 구조 해석</li>
+    </ul>
+    <div class="load-bar"><i></i></div>
+  </div>
+</div>
+
+<!-- ============ 주문 안내 (카톡 채널) ============ -->
+<div class="modal" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-panel">
+    <button class="modal-x" aria-label="닫기" data-close>✕</button>
+    <div class="m-kicker">ORDER · 카카오톡 채널</div>
+    <h3 id="order-title">15P 리포트 신청</h3>
+    <p class="m-sub">카카오톡 채널 <b>대운박사</b>로 접수합니다. 생년월일시와 성함만 보내면 접수 완료, 입금 확인 후 24시간 안에 PDF로 보내드립니다.</p>
+    <ol class="m-steps">
+      <li><span class="m-no">1</span><div><b>카톡 채널 열기</b>아래 버튼을 누르면 카카오톡 채널 <b>대운박사</b>가 새 창으로 열립니다.</div></li>
+      <li><span class="m-no">2</span><div><b>생년월일시 · 성함 보내기</b>양력 생년월일과 태어난 시간(모르면 '모름'), 성함을 한 줄로 보내 주세요. 궁금한 질문 3개도 함께 적으면 따로 답변해 드립니다.</div></li>
+      <li><span class="m-no">3</span><div><b>입금 · 발송</b>금액과 계좌를 안내드리고, 확인 후 24시간 안에 PDF로 보내드립니다.</div></li>
+    </ol>
+    <div class="m-box">
+      <div class="m-row"><span>상품명</span><b id="m-name">대운박사 2027 정미년 재물운 15P 정밀 리포트 (PDF)</b></div>
+      <div class="m-row"><span>분량 · 형식</span><b id="m-vol">15P · A4 PDF</b></div>
+      <div class="m-row"><span>판매자</span><b>대운컴퍼니 (대표 박경철 · 610-51-01171)</b></div>
+      <div class="m-row"><span>접수</span><b>카카오톡 채널 대운박사</b></div>
+    </div>
+    <div class="m-total" id="m-total"><span id="m-total-label">결제 금액 (부가세 포함)</span><strong id="m-price">{{PRICE_BASIC}}원</strong></div>
+    <a class="btn btn--primary" id="order-cta" href="{{KAKAO_URL}}" target="_blank" rel="noopener">카카오톡 채널로 신청하기</a>
+    <p class="m-extra" id="m-extra"><span aria-hidden="true">🔒</span> 프리미엄 운세 분석(100P+)과 2인 정밀 궁합(120P+)은 서로 다른 상품입니다. 필요한 쪽으로 접수해 주세요.</p>
+    <p class="m-fine" id="order-fine">신청·문의: 010-7107-2106 (문자) · 카카오톡 채널 <b>대운박사</b></p>
+    <div class="m-status" id="order-status" hidden></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="sticky-cta" id="sticky-cta">
+  <div class="sc-info">
+    <div class="sc-l">무료 결과는 여기까지</div>
+    <div class="sc-t">분석서 3종 · {{PRICE_BASIC}}원부터</div>
+  </div>
+  <a class="btn btn--primary" href="#product">분석서 보기</a>
+</div>
+
+<script src="src/jeolgi.js"></script>
+<script src="src/data.js"></script>
+<script src="src/engine.js"></script>
+<script src="src/app.js"></script>

@@ -1,1 +1,7 @@
 .DS_Store
+__pycache__/
+*.pyc
+.apt/
+miniapp/
+_deployed_check.html
+sample-15p-report.pdf
