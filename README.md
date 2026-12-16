@@ -1,7 +1,7 @@
 # 대운박사 · 2027 정미년 사주 웹앱
 
 운영: 대운컴퍼니 (대표 박경철 · 사업자등록번호 610-51-01171)
-라이브: https://kypark61.github.io/daewoon/ · 문의: 010-7107-2106
+라이브: https://kypark61.github.io/daewoon/ · 문의: 카카오톡 채널 `대운박사` https://pf.kakao.com/_FTqDX
 
 ## 구성
 

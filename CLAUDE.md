@@ -5,14 +5,15 @@
 
 - 라이브(정적): https://kypark61.github.io/daewoon/ — `main` 브랜치 루트(`/`), `.nojekyll`, GitHub Pages
 - 미니앱(Pickle): `05d2d20e-f9b0-498c-bedd-3cfd57ef10d2` (원래 작업 환경에서 `mini-app update`로 배포)
-- 문의: 010-7107-2106 · 카카오톡 채널 `대운박사` https://pf.kakao.com/_FTqDX
+- 문의: 카카오톡 채널 `대운박사` https://pf.kakao.com/_FTqDX
 
 ---
 
 ## ⚠️ 라이브 UI 보호 · 절대 규칙
 
 1. **`index.html` 화면에는 사업자 정보·가격·상품 3종 구조가 반드시 유지되어야 한다.**
-   - 사업자 정보: 대운컴퍼니 · 대표 박경철 · 610-51-01171 · 인천광역시 서구 청라한내로72번길 13, 413-비23호(청라동, 청라 큐브시그니처 2차 오피스텔) · 정보통신업 / 포털 및 기타 인터넷 정보 매매 서비스업 · 문의 010-7107-2106 · 카톡 채널 `대운박사`.
+   - 사업자 정보: 대운컴퍼니 · 대표 박경철 · 610-51-01171 · 인천광역시 서구 청라한내로72번길 13, 413-비23호(청라동, 청라 큐브시그니처 2차 오피스텔) · 정보통신업 / 포털 및 기타 인터넷 정보 매매 서비스업 · 문의 카카오톡 채널 `대운박사` (pf.kakao.com/_FTqDX).
+   - **휴대폰 번호는 화면·문서 어디에도 표기하지 않는다** — 문의·신청은 카카오톡 채널 `대운박사` 하나로 받는다.
    - 상품 3종:
      | 상품 | 분량 | 가격 표기 |
      | --- | --- | --- |
@@ -189,7 +190,7 @@ python3 report/build_report.py
 4. **HTML → PDF** — 서버리스에서 헤드리스 Chromium으로 A4 인쇄: Node는 `@sparticuz/chromium` + `puppeteer-core`(Vercel Node Function 메모리/크기 제한 주의), Python은 Playwright. `print_background: true`, margin 0, `prefer_css_page_size: true`, `media: "print"`.
 5. **저장·전달** — 비공개 스토리지에 `orders/{orderId}.pdf` 저장 → 단기 서명 URL(예: 10분~24시간) 발급 → `GET /api/reports/{orderId}/download?token=...`에서 `Content-Type: application/pdf`, `Content-Disposition: attachment`로 다운로드. 또는 검증 응답에서 PDF 바이트를 바로 스트리밍. 선택: 입력한 이메일로 다운로드 링크 발송.
 6. **실패 처리** — 결제는 PAID인데 생성이 실패하면 재시도 큐 + 운영자 알림, 최후 fallback으로 카카오톡 채널 `대운박사` 수동 발송(현재 운영과 동일, 24시간 내).
-7. **운영·법적 고지** — 결제 화면/영수증에 상호 대운컴퍼니 · 대표 박경철 · 610-51-01171 · 주소 · 문의 010-7107-2106 · 이용약관/개인정보 처리방침/환불 규정 링크. 생년월일시·이름은 리포트 생성 목적 외 사용 금지, 보관 기간 후 파기. rate limit·웹훅 서명 검증·HTTPS·서버 로그 PII 금지·멱등성 키 적용.
+7. **운영·법적 고지** — 결제 화면/영수증에 상호 대운컴퍼니 · 대표 박경철 · 610-51-01171 · 주소 · 문의 카카오톡 채널 `대운박사`(pf.kakao.com/_FTqDX) · 이용약관/개인정보 처리방침/환불 규정 링크. 생년월일시·이름은 리포트 생성 목적 외 사용 금지, 보관 기간 후 파기. rate limit·웹훅 서명 검증·HTTPS·서버 로그 PII 금지·멱등성 키 적용.
 8. **단계적 배포** — 포트원/토스 **테스트 키**로 (a) 정상 9,900원 결제, (b) 금액 변조 거부, (c) 중복 웹훅, (d) PDF 생성 실패 복구를 검증한 뒤 실키 전환. Vercel 배포 중에도 GitHub Pages(`https://kypark61.github.io/daewoon/`)는 200 OK·기존 UI 유지(롤백 경로).
 
 ---

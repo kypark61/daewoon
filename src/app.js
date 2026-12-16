@@ -663,7 +663,7 @@
             '<div><dt>소재지</dt><dd>인천광역시 서구 청라한내로72번길 13, 413-비23호(청라동, 청라 큐브시그니처 2차 오피스텔)</dd></div>' +
             '<div><dt>업태 · 종목</dt><dd>정보통신업 / 포털 및 기타 인터넷 정보 매매 서비스업</dd></div>' +
             '<div><dt>브랜드</dt><dd>대운박사 (카카오톡 채널명)</dd></div>' +
-            '<div><dt>문의</dt><dd>010-7107-2106</dd></div>' +
+            '<div><dt>문의</dt><dd>카카오톡 채널 대운박사 (pf.kakao.com/_FTqDX)</dd></div>' +
           "</dl>" +
           '<p class="biz-line"><span class="k">판매 상품</span><span>' +
             '<b>대운박사 2027 정미년 재물운 15P 정밀 리포트 (PDF)</b><span class="bz">{{PRICE_BASIC}}원</span><br>' +
@@ -825,7 +825,7 @@
       cta.hidden = true;
       if (st) {
         st.hidden = false;
-        st.textContent = "주문 링크가 아직 연결되지 않았습니다. 010-7107-2106으로 문자 주시면 안내드립니다.";
+        st.textContent = "주문 링크가 아직 연결되지 않았습니다. 카카오톡 채널 대운박사로 문의해 주시면 안내드립니다.";
       }
     }
     openModal();
@@ -859,8 +859,8 @@
       e.preventDefault();
       var st = $("#order-status");
       st.hidden = false;
-      st.textContent = "주문 링크가 아직 연결되지 않았습니다. 010-7107-2106으로 문자 주시면 결제 방법과 받으실 이메일을 확인해 보내드립니다.";
-      toast("신청·문의 010-7107-2106");
+      st.textContent = "주문 링크가 아직 연결되지 않았습니다. 카카오톡 채널 대운박사로 문의해 주시면 결제 방법과 받으실 이메일을 확인해 보내드립니다.";
+      toast("신청·문의: 카카오톡 채널 대운박사");
       return;
     }
     toast(PRODUCTS[guideKey].short + " · 카톡 채널로 이동합니다");

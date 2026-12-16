@@ -10,8 +10,12 @@
 """
 import json
 import os
+import re
 import sys
 from pathlib import Path
+
+# 문의는 카카오톡 채널 하나로 받는다 — 휴대폰 번호 표기가 다시 생기면 안 된다(번호 자체를 적지 않고 패턴으로 검사).
+PHONE_RE = re.compile(r"01[016789][-.\s]?\d{3,4}[-.\s]?\d{4}")
 
 BASE = Path(__file__).resolve().parent.parent
 WORK = Path(__file__).resolve().parents[3]
@@ -71,6 +75,9 @@ with sync_playwright() as p:
                        ("2인 정밀 궁합 (120P+)", "gunghap_label"),
                        ("박경철", "ceo_name")]:
         report["checks"][key] = token in body
+    # 휴대폰 번호는 내리고 카톡 채널로 통일 → 화면·원본 HTML 어디에도 남으면 안 된다
+    report["checks"]["phone_absent_text"] = not PHONE_RE.search(body)
+    report["checks"]["phone_absent_html"] = not PHONE_RE.search(page.content())
     # 프리미엄과 궁합은 따로 선다 — 묶여 있던 예전 상품명이 남아 있으면 안 된다
     report["checks"]["absent_merged_title"] = not any(
         t in body for t in ("1:1 심층 운명분석서", "심층 운명분석서 · 풀패키지 · 2인 궁합"))
@@ -185,6 +192,7 @@ report["failed_requests"] = sorted(set(report["failed_requests"]))[:20]
 print(json.dumps(report, ensure_ascii=False, indent=2))
 ok = (report["checks"].get("status") == 200 and not report["console_errors"]
       and not report["page_errors"] and report["checks"].get("biz_number")
+      and report["checks"].get("phone_absent_text") and report["checks"].get("phone_absent_html")
       and report["checks"].get("price_9900") and report["checks"].get("consult_label")
       and report["checks"].get("premium_label") and report["checks"].get("gunghap_label")
       and report["checks"].get("absent_merged_title")

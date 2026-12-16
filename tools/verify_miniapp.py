@@ -17,6 +17,7 @@ import argparse
 import json
 import os
 import pathlib
+import re
 import subprocess
 import sys
 
@@ -26,9 +27,11 @@ TARGET = ROOT / "_deployed_check.html"
 BUILD = WORK / ".apt"
 APP_ID = "05d2d20e-f9b0-498c-bedd-3cfd57ef10d2"
 
-BIZ_KEYS = ["대운컴퍼니", "박경철", "610-51-01171", "010-7107-2106", "대운박사",
+BIZ_KEYS = ["대운컴퍼니", "박경철", "610-51-01171", "대운박사",
             "인천광역시 서구 청라한내로72번길 13", "413-비23호(청라동", "청라 큐브시그니처 2차 오피스텔",
             "정보통신업", "포털 및 기타 인터넷 정보 매매 서비스업"]
+# 휴대폰 번호는 화면에서 내리고 카톡 채널로 통일했다 — 번호를 적지 않고 패턴으로 검사한다.
+PHONE_RE = re.compile(r"01[016789][-.\s]?\d{3,4}[-.\s]?\d{4}")
 PROD_KEYS = [
     "대운박사 2027 정미년 재물운 15P 정밀 리포트 (PDF)",
     "대운박사 프리미엄 운세 분석",
@@ -229,6 +232,9 @@ def main() -> int:
     for k in ABSENT_KEYS:
         if k in page_text:
             fails.append(f"2단 개편에서 뺐던 가격이 남아 있음: '{k}'")
+    phone_hits = PHONE_RE.findall(target.read_text(encoding="utf-8"))
+    if phone_hits:
+        fails.append(f"휴대폰 번호가 페이지에 남아 있음: {sorted(set(phone_hits))[:3]}")
 
     print(json.dumps({
         "selfTest": f"{len(st) - len(bad)}/{len(st)} ok",
