@@ -112,10 +112,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   background: linear-gradient(160deg, rgba(200, 169, 106, 0.16), rgba(200, 169, 106, 0.02));
 }
 .brand-txt {
-  color: #E9E4D8; font-size: 12.5px; letter-spacing: 0.16em; text-transform: uppercase;
+  color: #E9E4D8; font-size: 12.5px; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap;
 }
 .brand-txt em { font-style: normal; color: var(--gold); letter-spacing: 0.08em; }
-.tb-note { color: rgba(233, 228, 216, 0.55); font-size: 11.5px; letter-spacing: 0.14em; }
+.tb-note { color: rgba(233, 228, 216, 0.55); font-size: 11.5px; letter-spacing: 0.14em; white-space: nowrap; }
 
 /* ---------------- 공통 ---------------- */
 .wrap { width: 100%; max-width: 680px; margin: 0 auto; padding: 0 20px; }
@@ -1712,7 +1712,7 @@ var COPY = {
       summaryTitles: ["2027 재물운 핵심 키워드", "돈이 새는 포인트", "잘 맞는 돈 버는 스타일"],
       lockSub: "무료 결과는 원국과 3줄 요약까지. 아래는 15P 정밀 리포트에 들어가는 항목을 그대로 옮긴 미리보기이고, 프리미엄 운세 분석(100P+)에서는 여기에 12개월 운세·10년 대운·질문 3개 답변이 이어집니다. 2인 정밀 궁합(120P+)은 두 사람의 사주를 나란히 놓고 맞춰 봅니다.",
       lockLoss: "돈 새는 달과 피해야 할 타이밍을 모르고 지나치면, 그 한 해는 그대로 갑니다. 이미 뽑아 둔 내 원국·2027 재물지수에 이어서 <b>내 사주의 12개월 흐름</b>을 지금 확인하세요.",
-      shareTitle: "내 재물·사업운"
+      shareTitle: "내 재물·사업운", tab: "2027 리포트"
     },
     career: {
       key: "career", chip: "직장 · 이직운", short: "직장·이직운",
@@ -1729,7 +1729,7 @@ var COPY = {
       summaryTitles: ["2027 직장운 핵심 키워드", "일터에서 조심할 포인트", "잘 맞는 일하는 스타일"],
       lockSub: "무료 결과는 원국과 세 줄 요약까지. 아래는 15P 정밀 리포트에 들어가는 항목을 그대로 옮긴 미리보기이고, 프리미엄 운세 분석(100P+)에서는 12개월 직장·이직운과 10년 대운·질문 3개 답변이 이어집니다.",
       lockLoss: "이직·이동의 달과 문서·협상이 열리는 타이밍을 모르고 지나치면, 한 해의 자리가 그대로 굳습니다. 이미 뽑아 둔 내 원국·2027 직장운에 이어서 <b>내 사주의 12개월 일의 흐름</b>을 지금 확인하세요.",
-      shareTitle: "내 직장·이직운"
+      shareTitle: "내 직장·이직운", tab: "직장·이직운"
     },
     love: {
       key: "love", chip: "연애 · 궁합운", short: "연애·궁합운",
@@ -1746,7 +1746,7 @@ var COPY = {
       summaryTitles: ["2027 연애운 핵심 키워드", "관계에서 조심할 포인트", "인연이 잘 맞는 스타일"],
       lockSub: "무료 결과는 원국과 세 줄 요약까지. 아래는 15P 정밀 리포트에 들어가는 항목을 그대로 옮긴 미리보기이고, 두 사람의 사주를 나란히 놓고 합충·대운을 비교하는 2인 정밀 궁합(120P+)과 한 사람 심층 프리미엄 운세 분석(100P+)으로 이어집니다.",
       lockLoss: "인연이 열리는 달과 관계가 흔들리는 달을 모르고 지나치면, 마음이 식은 뒤에야 알게 됩니다. 이미 뽑아 둔 내 원국·2027 인연운에 이어서 <b>내 배우자궁과 12개월 흐름</b>을 지금 확인하세요.",
-      shareTitle: "내 연애·궁합운"
+      shareTitle: "내 연애·궁합운", tab: "연애·궁합운"
     },
     health: {
       key: "health", chip: "건강 · 2027 총운", short: "건강·2027 총운",
@@ -1763,7 +1763,7 @@ var COPY = {
       summaryTitles: ["2027 건강운 핵심 키워드", "몸이 약해지기 쉬운 포인트", "건강을 지키는 스타일"],
       lockSub: "무료 결과는 원국과 세 줄 요약까지. 아래는 15P 정밀 리포트에 들어가는 항목을 그대로 옮긴 미리보기이고, 프리미엄 운세 분석(100P+)에서는 12개월 건강·총운과 10년 대운·질문 3개 답변이 이어집니다.",
       lockLoss: "몸이 먼저 신호를 보내는 달과 회복이 빠른 달을 모르고 지나치면, 한 해를 병원과 함께 보내게 됩니다. 이미 뽑아 둔 내 원국·오행 균형에 이어서 <b>내 사주의 12개월 건강·총운</b>을 지금 확인하세요.",
-      shareTitle: "내 건강·2027 총운"
+      shareTitle: "내 건강·2027 총운", tab: "건강·총운"
     }
   },
 
@@ -2764,7 +2764,7 @@ var SAJU = (function () {
     screenInput.classList.remove("is-active");
     screenReport.classList.add("is-active");
     window.scrollTo({ top: 0, behavior: "auto" });
-    $("#tb-note").textContent = "대운박사 · " + (state.it && state.it.cat ? state.it.cat.chip : "2027 리포트");
+    $("#tb-note").textContent = "대운박사 · " + (state.it && state.it.cat ? state.it.cat.tab : "2027 리포트");
     bindReport();
     setTimeout(function () { $$(".reveal").forEach(function (n) { n.classList.add("is-in"); }); }, 60);
   }
